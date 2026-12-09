@@ -1,16 +1,18 @@
-﻿#include <stdio.h>
-int main(){
-    float x = 60.0f;   /* цена за литр молока в марте, руб. */
-    float a = 10.0f;   /* повышение цены с 1 апреля, руб.  */
-    int   V = 4;       /* литров молока в день             */
-    int   daya = 30;      /* дней в апреле                    */
-    float P, V, S;     /* цена, объём, сумма               */
-    P = 2*x + a;         /* цена в апреле, руб./л            */
-    V = K * Daya;         /* всего литров за апрель           */
-    tot = V * Pa;         /* сумма к оплате за апрель, руб.   */
-    printf("Цена в марте:        %.2f руб./л\n", x);
-    printf("Цена в апреле:       %.2f руб./л\n", Pa);
-    printf("Доставлено за апрель:%d л\n", (int)V);
-    printf("Сумма к оплате:      %.2f руб.\n", tot);
+﻿#define _CRT_SECURE_NO_WARNINGS
+#include <stdio.h>
+#include <locale.h>
+int main(void)
+{
+    setlocale(LC_ALL, "RUS");
+    int N;
+    double prod = 1.0;
+    printf("Введите целое N: ");
+    scanf("%d", &N);
+
+    for (int i = 1; i <= N; i++)
+    {
+        prod *= 1.0 + i / 10.0;
+    }
+    printf("Произведение = %.4f\n", prod);
     return 0;
 }
