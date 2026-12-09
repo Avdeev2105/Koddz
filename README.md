@@ -1,6 +1,6 @@
 **Условие задачи:**
 Вычислите для целого N, заданного пользователем, значение произведения
-1.2 * 1.3 * 1.N
+1.1 * 1.2 * 1.3 * 1.N
 
 **Блок-схема:**
 
@@ -8,11 +8,16 @@
 
 **Код на языке С**
 
-#define _CRT_SECURE_NO_WARNINGS
-#include <stdio.h>
-#include <locale.h>
-int main(void)
-{
+    #define _CRT_SECURE_NO_WARNINGS
+
+    #include <stdio.h>
+
+    #include <locale.h>
+
+    int main(void)
+
+    {
+
     setlocale(LC_ALL, "RUS");
     int N;
     double prod = 1.0;
@@ -25,5 +30,5 @@ int main(void)
     }
     printf("Произведение = %.4f\n", prod);
     return 0;
-}
+    }
 
